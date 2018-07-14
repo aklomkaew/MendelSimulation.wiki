@@ -1,11 +1,11 @@
-### Mendelian Simulation
+## Mendelian Simulation
 Course Name: Object-Oriented C++
 ; Spring 2018
 
-## Assignment
+### Assignment
 You are to write a simulation program to demonstrate the processes of inheritance incorporating the Mendelian laws of genetics. The design and implementation of this program must follow object-oriented design principles.
 
-## Requirements
+### Requirements
 1. The simulation shall be able to define two "parent" organisms and their genotype for a test run. Data defining an organism shall consist of a name (given as a _genus species_, such as _Pisum sativum_), the number of genes in the genotype to be studied, and data defining each gene. All data defining the two organisms shall be read from a data file which will be provided. The format of the data file is given below. A parser class that can be used to read the data file will also be provided.
 2. The simulation shall represent the genotype of an organism as a list of any number of genes. A gene will contain, at a minimum, the following information:
   * A brief description of the trait, e.g. "Plant stature".
