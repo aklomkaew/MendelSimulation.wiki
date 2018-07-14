@@ -13,3 +13,6 @@ You are to write a simulation program to demonstrate the processes of inheritanc
   * An indicator as to which trait is the dominant trait.
   * A character to represent each allele. Note: A capital letter shall be used to represent a dominant trait and its corresponding lower case letter to represent the recessive trait of the pair.
 3. After reading all data defining two parent organisms, the simulation shall then query the user for the number of offspring to generate. This can be in the range of 1 to 1000. A Mendelian cross between the two organisms shall then be performed and the results shall be printed on the screen. 
+
+
+**Preliminary Class Diagram, Class Outline, and Functionality Outline are included in Documentation folder.**
