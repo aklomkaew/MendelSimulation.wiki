@@ -1,6 +1,6 @@
 ### Mendelian Simulation
 Course Name: Object-Oriented C++
-Semester: Spring 2018
+;Semester: Spring 2018
 
 ## Assignment
 You are to write a simulation program to demonstrate the processes of inheritance incorporating the Mendelian laws of genetics. The design and implementation of this program must follow object-oriented design principles.
